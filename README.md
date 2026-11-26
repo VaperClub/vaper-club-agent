@@ -1,21 +1,20 @@
 # Vaper Club Agent
 
-Official AI Agent integration resources for [Vaper Club](https://vaper.club), providing MCP connectivity, Agent Skills, and public API documentation for vape product, brand, model, and store data.
+Official AI Agent integration resources for [Vaper Club](https://vaper.club), providing MCP connectivity, Agent Skills, and public API documentation for **vape search**, **vape price compare**, and structured vape product, brand, model, shop, and review data.
 
-Vaper Club provides structured product catalog information to help AI agents and developers discover, search, and understand vaping products and related brands.
+Vaper Club helps AI agents and developers search vape products across online retailers, compare prices and stock for the same standardized model across shops, and explore vape brands, stores, reviews, and industry news.
 
 ## What is Vaper Club?
 
-[Vaper Club](https://vaper.club) is a product discovery and information platform focused on the global vaping industry.
+[Vaper Club](https://vaper.club) is a **vape search** and **vape price compare** platform focused on the global vaping industry.
 
-It provides structured information about:
+Key capabilities and structured data include:
 
-- **Products** – Product names, descriptions, specifications, categories, and images.
-- **Brands** – Brand profiles, official websites, and product portfolios.
-- **Models** – Normalized product model information and identification.
-- **Listings** – Product listings from different online vape retailers.
-- **Stores** – Retailer information and product availability.
-- **Market Data** – Product pricing and other available catalog information.
+- **Vape Search** – Search vape products and shop offers by keyword, brand, model, category, country, or shop, with price, stock status, variants, and ratings.
+- **Vape Price Compare** – Compare prices, variants, and stock availability of the same standardized vape model across different online retailers, sorted cheapest first.
+- **Products & Models** – Normalized product model identification, specifications, categories, descriptions, and images.
+- **Brands & Stores** – Brand profiles, official websites, product portfolios, and retailer information.
+- **Reviews & Industry Posts** – User review summaries, latest reviews, news, and guides.
 
 ## Integration Options
 
@@ -60,10 +59,10 @@ Skills are designed to work with compatible AI agent environments and can be ext
 
 | Skill | Description |
 |---|---|
-| `vaper-club-discovery` | Search posts (news, reviews, guides), brands and retail shops. |
-| `vaper-club-product-research` | Find and identify products, see prices and stock across shops, compare offers of the same model. |
-| `vaper-club-brand-research` | Build a brand profile: background, website, company, aliases, categories and models. |
-| `vaper-club-product-reviews` | Summarize user reviews, ratings, and common praise and complaints of a product. |
+| `vaper-club-product-research` | **Vape search** and **vape price compare**: find vape products, identify models, check prices and stock across shops, and compare offers of the same model. |
+| `vaper-club-discovery` | Search vape industry posts (news, reviews, guides), brands and retail shops. |
+| `vaper-club-brand-research` | Build a vape brand profile: background, website, company, aliases, categories and models. |
+| `vaper-club-product-reviews` | Search and summarize user reviews, ratings, and common praise and complaints of a vape product. |
 
 See [skills/index.json](skills/index.json) and the `skills/` directory for individual skill instructions.
 
@@ -98,7 +97,11 @@ Copy the required directories from `skills/` (for example `skills/vaper-club-pro
 ### Use the Public API
 
 ```bash
+# Vape search
 curl "https://api.vaper.club/public-api/v1/products/search?q=disposable&pageSize=5"
+
+# Vape price compare across shops (cheapest first)
+curl "https://api.vaper.club/public-api/v1/products/compare?q=caliburn+g3&limit=5"
 ```
 
 See [docs/api.md](docs/api.md) for all endpoints.
@@ -107,10 +110,11 @@ See [docs/api.md](docs/api.md) for all endpoints.
 
 Vaper Club integrations can help developers and AI agents with:
 
-- Reading the latest vape industry posts and searching articles.
-- Searching brands and shops, and reading their profiles.
-- Searching products and comparing prices and stock of the same model across retailers.
+- **Vape search** across online vape shops with brand, model, category, country, and shop filters.
+- **Vape price compare** to find the lowest prices and check stock of the same standardized model across retailers.
 - Summarizing product ratings and the newest user reviews.
+- Searching vape brands and retail shops, and reading their profiles.
+- Reading the latest vape industry posts and searching articles.
 - Building applications that consume structured vaping industry data.
 
 Actual capabilities and data availability depend on the API and MCP tools currently exposed by Vaper Club. Vaper Club is intended for adults only and provides no guidance on circumventing age verification or legal restrictions.

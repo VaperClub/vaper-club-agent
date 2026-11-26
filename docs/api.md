@@ -1,6 +1,6 @@
 # Vaper.club Public REST API
 
-Read-only JSON API for posts, brands, shops, products and reviews. Same data and logic as the [MCP server](https://vaper.club/developers/mcp.md).
+Read-only JSON API for **vape search**, **vape price compare**, and vape industry data (posts, brands, shops, products, and reviews). Same data and logic as the [MCP server](https://vaper.club/developers/mcp.md).
 
 - **Base URL:** `https://api.vaper.club/public-api/v1`
 - **Auth:** none. Rate limited per IP.
@@ -31,10 +31,10 @@ Read-only JSON API for posts, brands, shops, products and reviews. Same data and
 - `GET /shops/search?q&country&language&page&pageSize` – at least one of `q`, `country` (ISO 3166-1 alpha-2).
 - `GET /shops/{shopId}` or `GET /shops/details?shopId&slug&shopName` – profile, locations, main brands and categories.
 
-### Products
+### Products (Vape Search & Vape Price Compare)
 
-- `GET /products/search?q&brandName&modelName&categoryName&country&shop&sortBy&language&page&pageSize` – `q` required. `sortBy`: `relevance` \| `latest` \| `rating` \| `reviews` \| `price_asc` \| `price_desc`. Each item is one shop's offer.
-- `GET /products/compare?q&brandName&modelName&categoryName&country&shop&language&limit` – offers of the best-matching model, cheapest first, `limit` ≤ 10.
+- `GET /products/search?q&brandName&modelName&categoryName&country&shop&sortBy&language&page&pageSize` – **Vape search**: search shop product offers (`q` required; `sortBy`: `relevance` \| `latest` \| `rating` \| `reviews` \| `price_asc` \| `price_desc`). Each item is one shop's offer.
+- `GET /products/compare?q&brandName&modelName&categoryName&country&shop&language&limit` – **Vape price compare**: compare prices and stock for offers of the best-matching standardized model across shops, cheapest first (`limit` ≤ 10).
 - `GET /products/reviews?q&brandName&modelName&categoryName&country&shop&language&limit&sortBy` – review summary (all reviews) and newest reviews of the best-matching product; `limit` ≤ 20 (default 10); `sortBy`: `latest` \| `helpful`.
 
 ### Site reference and skills

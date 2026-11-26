@@ -2,7 +2,7 @@
 
 # Vaper.club MCP Server (Python, local STDIO adapter)
 
-`vaper-club-mcp` is a lightweight [Model Context Protocol](https://modelcontextprotocol.io) server that runs locally over STDIO and forwards every tool call to the [Vaper.club Public API](https://api.vaper.club/public-api/v1/). It is functionally identical to the [npm package](https://www.npmjs.com/package/vaper-club-mcp) of the same name.
+`vaper-club-mcp` is a lightweight [Model Context Protocol](https://modelcontextprotocol.io) server for **vape search** and **vape price compare** (plus vape brands, shops, posts, and reviews). It runs locally over STDIO and forwards every tool call to the [Vaper.club Public API](https://api.vaper.club/public-api/v1/). It is functionally identical to the [npm package](https://www.npmjs.com/package/vaper-club-mcp) of the same name.
 
 Vaper.club also runs a hosted MCP server at <https://api.vaper.club/mcp/>.
 
@@ -10,7 +10,8 @@ Vaper.club also runs a hosted MCP server at <https://api.vaper.club/mcp/>.
 
 All tools are read-only and return the unmodified Public API response. Cite the `sourceUrl` of each result.
 
-`search_products`, `compare_products`, `get_product_reviews`, `search_brands`, `get_brand_details`, `get_product_categories`, `get_latest_posts`, `search_posts`, `search_shops`, `get_shop_details`.
+- **Vape search & vape price compare:** `search_products`, `compare_products`, `get_product_reviews`, `get_product_categories`
+- **Brands, shops & posts:** `search_brands`, `get_brand_details`, `search_shops`, `get_shop_details`, `get_latest_posts`, `search_posts`
 
 ## Installation and usage
 

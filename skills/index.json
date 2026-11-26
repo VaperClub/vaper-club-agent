@@ -4,30 +4,30 @@
     {
       "name": "vaper-club-discovery",
       "type": "skill-md",
-      "description": "Search Vaper.club for vape industry posts, brands and retail shops. Use when users ask about industry news, articles, brand background or where shops are located.",
+      "description": "Vape search across Vaper.club for industry posts, brands and retail shops. Use when users ask about vape news, articles, brand background or where vape shops are located.",
       "url": "/.well-known/agent-skills/vaper-club-discovery/SKILL.md",
-      "digest": "sha256:a893498afb5f3d2dda9d8e7d167d341b98f4699439e54bd65469c456303e8bf0"
+      "digest": "sha256:7a5149692cb40cb695d6fc64ece633cfc952e96f2a19027b48418f06fb857f55"
     },
     {
       "name": "vaper-club-product-research",
       "type": "skill-md",
-      "description": "Research and compare vape products with Vaper.club data. Use when users want to find a product, identify its model, see prices and stock across shops, or compare offers of the same model.",
+      "description": "Vape search and vape price compare using Vaper.club data. Use when users want to search for a vape product, identify its model, check prices and stock across online vape shops, or compare prices and offers of the same model.",
       "url": "/.well-known/agent-skills/vaper-club-product-research/SKILL.md",
-      "digest": "sha256:2e86edeb0f0917ddb631577bdcd17015a69fdbdffc32aa9e89ba01e0a8537cad"
+      "digest": "sha256:c38073af50f71bb2af28295ff97dd233223051f1fb727344d60de85d4f529ac8"
     },
     {
       "name": "vaper-club-brand-research",
       "type": "skill-md",
-      "description": "Build a brand profile from Vaper.club data. Use when users ask about a vape brand's background, official website, company, aliases, product categories or models.",
+      "description": "Build a vape brand profile from Vaper.club data. Use when users ask about a vape brand's background, official website, company, aliases, product categories or models.",
       "url": "/.well-known/agent-skills/vaper-club-brand-research/SKILL.md",
-      "digest": "sha256:4e03c47189b7d97da04d6ce317744e5f3ec2156829095a02af489cffa1b0eac1"
+      "digest": "sha256:345f0c8fe12e689331e1af22ab70956b940e3a8f981c0df5f7dfc9afe5fb8466"
     },
     {
       "name": "vaper-club-product-reviews",
       "type": "skill-md",
-      "description": "Summarize user reviews of a vape product from Vaper.club. Use when users ask what people think of a product, its rating, or common praise and complaints.",
+      "description": "Search and summarize user reviews of a vape product from Vaper.club. Use when users ask what people think of a vape product, its rating, or common praise and complaints.",
       "url": "/.well-known/agent-skills/vaper-club-product-reviews/SKILL.md",
-      "digest": "sha256:7ae8d13bc070016f1f01fe9ef1a092fc1c89124700efd866f699dc312fac6dd7"
+      "digest": "sha256:8e81abcc5666df4827d5a0304a5ae8b3767e0fa5a0953da4d81a564228cc9bff"
     }
   ]
 }

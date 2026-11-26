@@ -1,7 +1,7 @@
 {
   "name": "vaper-club-mcp",
   "version": "1.0.1",
-  "description": "Local STDIO MCP server for Vaper.club: search vape products, brands, shops and reviews through the Vaper.club Public API.",
+  "description": "Local STDIO MCP server for Vaper.club: vape search, vape price compare across shops, brands, shops and reviews via the Vaper.club Public API.",
   "type": "module",
   "bin": {
     "vaper-club-mcp": "dist/index.js"
@@ -27,6 +27,9 @@
     "model-context-protocol",
     "vaper.club",
     "vape",
+    "vape-search",
+    "vape-price-compare",
+    "price-comparison",
     "ai-agent"
   ],
   "license": "MIT",

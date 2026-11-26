@@ -1,6 +1,6 @@
 # Vaper.club MCP Server (local STDIO adapter)
 
-`vaper-club-mcp` is a lightweight [Model Context Protocol](https://modelcontextprotocol.io) server that runs locally over STDIO and forwards every tool call to the [Vaper.club Public API](https://api.vaper.club/public-api/v1/). It contains no database, search or business logic of its own.
+`vaper-club-mcp` is a lightweight [Model Context Protocol](https://modelcontextprotocol.io) server for **vape search** and **vape price compare** (plus vape brands, shops, posts, and reviews). It runs locally over STDIO and forwards every tool call to the [Vaper.club Public API](https://api.vaper.club/public-api/v1/). It contains no database, search or business logic of its own.
 
 Vaper.club also runs an official hosted MCP server at <https://api.vaper.club/mcp/>. Use this package when your client prefers a local STDIO process; use the hosted endpoint when it supports remote servers.
 
@@ -8,16 +8,16 @@ Vaper.club also runs an official hosted MCP server at <https://api.vaper.club/mc
 
 All tools are read-only. Results are the unmodified Public API response (`success`, `data`, `pagination`, `meta`, `error`), returned both as text and as `structuredContent`. Cite the `sourceUrl` of each result. Missing fields mean unknown, not zero.
 
-| Tool                               | Purpose                                                                                   |
-| ---------------------------------- | ----------------------------------------------------------------------------------------- |
-| `search_products`                  | Search shop product offers (filters: brand, model, category, country, shop, sort, paging) |
-| `compare_products`                 | Offers of the best-matching model, cheapest first                                         |
-| `get_product_reviews`              | Review summary and reviews of the best-matching product                                   |
-| `search_brands`                    | Search brands by keywords or category                                                     |
-| `get_brand_details`                | Brand profile by `brand_id`, `slug` or `brand_name`                                       |
-| `get_product_categories`           | Supported product categories                                                              |
-| `get_latest_posts`, `search_posts` | News, reviews and guides                                                                  |
-| `search_shops`, `get_shop_details` | Retail shops                                                                              |
+| Tool                               | Purpose                                                                                                              |
+| ---------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| `search_products`                  | **Vape search** — search shop product offers (filters: brand, model, category, country, shop, sort, paging)          |
+| `compare_products`                 | **Vape price compare** — compare prices and stock for offers of the best-matching model across shops, cheapest first |
+| `get_product_reviews`              | Review summary and reviews of the best-matching product                                                              |
+| `search_brands`                    | Search brands by keywords or category                                                                                |
+| `get_brand_details`                | Brand profile by `brand_id`, `slug` or `brand_name`                                                                  |
+| `get_product_categories`           | Supported product categories                                                                                         |
+| `get_latest_posts`, `search_posts` | News, reviews and guides                                                                                             |
+| `search_shops`, `get_shop_details` | Retail shops                                                                                                         |
 
 Not exposed, because the Public API does not provide them: product lookup by id (product identifiers are never returned; use `search_products`) and compatible-accessory queries.
 
